@@ -1,0 +1,1 @@
+Transfer over from https://github.com/crafatar/crafatar/issues/43
