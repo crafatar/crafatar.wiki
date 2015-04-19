@@ -33,6 +33,7 @@ Please don't list websites that use Crafatar:
 ### [](12,528k) [ExcaliCube](http://excalicube.net)
 
 
+
 # Services & Plugins using Crafatar
 
 ### [Technic Launcher](http://technicpack.net/download)
@@ -73,3 +74,34 @@ Please don't list websites that use Crafatar:
 
 ### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
 > Edit your skin on the **web** with various overlays and modifications.
+
+
+
+# What people say about Crafatar
+
+[The Shotbow Network](https://twitter.com/ShotbowNetwork/status/565201303555829762):
+> Crafatar is the best at what it does.
+
+[Rileriscool](https://twitter.com/rileriscool/status/562057234986065921):
+> WOW, Crafatar is FAST
+
+[DrCorporate](https://www.reddit.com/r/admincraft/comments/2r1ns6/crafatar_has_been_updated_with_3d_renders/cnbq5f1)
+> You do excellent work on Crafatar and are awesome! A very polished, concise & clean project IMO.
+
+[cyanide43](https://www.reddit.com/r/admincraft/comments/2nth0j/introducing_crafatar_a_new_minecraft_avatar/cmgpq85):
+> This is excellent for my website! Good work.
+
+[confuser](https://github.com/BanManagement/BanManager-WebUI/issues/16#issuecomment-73230674):
+> It's one of the few services that actually does HTTP header caching correctly
+
+[Dabsunter](http://forum.survivia.net/index.php?/topic/13834-site-on-a-tous-perdu-la-t%C3%AAte/)
+> Crafatar seems to stand out from others
+
+[AlexWebber](https://forums.spongepowered.org/t/crafatar-a-new-minecraft-avatar-service/4964/19):
+> This is really cool! Keep up the great work!
+
+[Enter_](https://forums.spongepowered.org/t/crafatar-a-new-minecraft-avatar-service/4964/21):
+> This really is looking amazing. Continue working on this awesome stuff guys! Absolutely love it!
+
+[Dannyps](https://forums.spongepowered.org/t/crafatar-a-new-minecraft-avatar-service/4964/22):
+> I'd like to congratulate you on this project, it's just awesome! Keep up the good work :smile:
