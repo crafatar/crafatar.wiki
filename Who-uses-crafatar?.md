@@ -1,48 +1,75 @@
-Websites using crafatar:
+# Websites using Crafatar
 
-| Alexa ranking | domain                         |
-| -------:      | :----                          |
-| 15121         | http://technicpack.net         |
-| 110881        | http://shotbow.net             |
-| 375107        | http://worldofminecraft.com    |
-| 478895        | http://playmindcrack.com       |
-| 561916        | http://freebuilders.org        |
-| 698047        | http://sandlotminecraft.com    |
-| 790277        | http://minecraft-techworld.com |
-| 1210428       | http://namemc.com              |
-| 1235893       | http://avicus.net              |
-| 1763697       | http://timolia.de              |
-| 1835814       | http://survivia.net            |
-| 1853288       | http://mcmonkey.org            |
-| 1869993       | http://funville.eu             |
-| 1912654       | http://minefrost.net           |
-| 2436522       | http://globcraft.com           |
-| 2642916       | http://mineshop.fr             |
-| 3203997       | http://youcancraft.de          |
-| 3338650       | http://mcpestuffs.com          |
-| 3565930       | http://hellominers.com         |
-| 3987932       | http://terraconia.de           |
-| 4684162       | http://craftfriends.fr         |
-| 5449304       | http://maplecraftmc.com        |
-| 5792871       | http://redstoner.com           |
-| 5872217       | http://crystalcraftmc.com      |
-| 6526561       | http://excalicube.net          |
-| 6902155       | http://snw.io                  |
-| 15058417      | http://mcapanel.com            |
-| 20650391      | http://glowstonepvp.com        |
-| 24342587      | http://skinit.jake0oo0.me      |
+<!--
+
+Please sort this list by global alexa rank: https://www.alexa.com/siteinfo
+Prepend the rank in a comment.
+
+If it's not obvious where Crafatar is used on a website, link to a specific page, if possible.
+
+Please don't list websites that use Crafatar:
+- only through one of the plugins listed below
+- for a few hardcoded images when the alexa rank is > 5,000k (there are too many)
+
+-->
+
+### [](    12k) [Technic Platform](http://technicpack.net)
+### [](   125k) [The Shotbow Network](http://shotbow.net)
+### [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
+### [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
+### []( 1,061k) [Avicus Network](https://avicus.net/staff)
+### []( 1,107k) [Minecraft Name Checker](https://namemc.com)
+### []( 1,788k) [Minefrost](http://minefrost.net/#team)
+### []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
+### []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
+### []( 2,579k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
+### []( 2,661k) [MCPE Stuffs](http://www.mcpestuffs.com)
+### []( 2,976k) [Funville](https://www.funville.eu/pages/team)
+### []( 3,448k) [HelloMiners](http://hellominers.com/)
+### []( 5,633k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
+### []( 6,180k) [Redstoner](http://redstoner.com/users)
+### []( 6,780k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
+### [](17,551k) [YouCanCraft](https://youcancraft.de)
+### [](12,528k) [ExcaliCube](http://excalicube.net)
 
 
-Other services & plugins using crafatar:
+# Services & Plugins using Crafatar
 
-* **XenForo**: [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/update?update=13791) *([source](lol768/XenForo-MCASSOC))*
-* **XenForo**: [MineCraft Avatar](https://xenforo.com/community/resources/nobita-minecraft-avatar.2409/updates)
-* **Discourse**: [Minecraft Heads](https://github.com/yeahwhat-mc/discourse-minecraft-heads)
-* **Vanilla**: [vanilla-forums-crafatar](https://github.com/crafatar/vanilla-forums-crafatar)
-* **Slack**: [wither](https://github.com/qrush/wither) (A Minecraft chat gateway)
-* **Slack**: [SlackMC](https://github.com/CircuitSoftGroup/SlackMC) (Another Minecraft chat gateway)
-* [BanManager](https://github.com/BanManagement/BanManager-WebUI)
-* [BungeeWeb](http://www.spigotmc.org/resources/bungeeweb.802/) *([source](https://github.com/Dead-i/BungeeWeb))*
-* [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/) *([source](https://github.com/TheNathanG/PictureLogin))*
+### [Technic Launcher](http://technicpack.net/download)
+> Install thousands of modpacks with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
 
-I will ocassionally update this list.
+### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
+> Shows Minecraft avatars and links Minecraft accounts in **XenForo** forums. *[source code](lol768/XenForo-MCASSOC)*
+
+### [Ban Management](http://dev.bukkit.org/bukkit-plugins/ban-management/)
+> **Bukkit** plugin that allows you to store reasons for bans. Comes with a web frontend including stats and search. *[source code](https://github.com/BanManagement)*
+
+### [BungeeWeb](http://www.spigotmc.org/resources/bungeeweb.802/)
+> A logger and web interface for **BungeeCord** that provides an overview of your server and useful logs through user actions. *[source code](https://github.com/Dead-i/BungeeWeb)*
+
+### [McAdminPanel](http://mcapanel.com/)
+> Manage your **Bukkit** server from your browser. *[source code](https://github.com/TheChillerCraft/AdminPanel)*
+
+### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
+> Greets players on **Bukkit** servers with their avatar in chat. Message and avatar are very customizable. *[source code](https://github.com/TheNathanG/PictureLogin)*
+
+### [MineCraft Avatar](https://xenforo.com/community/resources/nobita-minecraft-avatar.2409/)
+> Downloads avatars and uses them as profile pictures in **XenForo** forums.
+
+### [Minecraft Heads](https://github.com/yeahwhat-mc/discourse-yeahwhat/)
+> Shows Minecraft avatars in **Discourse** forums.
+
+### [Crafatar Avarars](http://vanillaforums.org/addon/crafatar-plugin)
+> Plugin for **Vanilla 2** forums that uses Minecraft avatars.
+
+### [SlackMC](https://github.com/CircuitSoftGroup/SlackMC)
+> Exchange messages between Minecraft and Slack. Works with **BungeeCord**, **Bukkit**, **Sponge**, and **Forge**.
+
+### [wither](https://github.com/qrush/wither)
+> A simple Slack to Minecraft chat gateway, works with **vanilla servers**.
+
+### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
+> **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine
+
+### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
+> Edit your skin on the **web** with various overlays and modifications.
