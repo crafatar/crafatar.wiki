@@ -1,3 +1,7 @@
+Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
+
+----
+
 # Websites using Crafatar
 
 <!--
@@ -32,7 +36,7 @@ Please don't list websites that use Crafatar:
 ### [](17,551k) [YouCanCraft](https://youcancraft.de)
 ### [](12,528k) [ExcaliCube](http://excalicube.net)
 
-
+-----
 
 # Services & Plugins using Crafatar
 
@@ -75,7 +79,7 @@ Please don't list websites that use Crafatar:
 ### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
 > Edit your skin on the **web** with various overlays and modifications.
 
-
+-----
 
 # What people say about Crafatar
 
