@@ -17,25 +17,25 @@ Please don't list websites that use Crafatar:
 
 -->
 
-### [](    12k) [Technic Platform](http://technicpack.net)
-### [](   125k) [The Shotbow Network](http://shotbow.net)
-### [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
-### [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
-### []( 1,061k) [Avicus Network](https://avicus.net/staff)
-### []( 1,107k) [Minecraft Name Checker](https://namemc.com)
-### []( 1,788k) [Minefrost](http://minefrost.net/#team)
-### []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
-### []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
-### []( 2,579k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
-### []( 2,661k) [MCPE Stuffs](http://www.mcpestuffs.com)
-### []( 2,976k) [Funville](https://www.funville.eu/pages/team)
-### []( 3,448k) [HelloMiners](http://hellominers.com/)
-### []( 5,633k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
-### []( 6,180k) [Redstoner](http://redstoner.com/users)
-### []( 6,780k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
-### [](17,551k) [YouCanCraft](https://youcancraft.de)
-### [](12,528k) [ExcaliCube](http://excalicube.net)
-### [](12,663k) [MCUsername](http://mcusername.net/)
+* [](    12k) [Technic Platform](http://technicpack.net)
+* [](   125k) [The Shotbow Network](http://shotbow.net)
+* [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
+* [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
+* []( 1,061k) [Avicus Network](https://avicus.net/staff)
+* []( 1,107k) [Minecraft Name Checker](https://namemc.com)
+* []( 1,788k) [Minefrost](http://minefrost.net/#team)
+* []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
+* []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
+* []( 2,579k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
+* []( 2,661k) [MCPE Stuffs](http://www.mcpestuffs.com)
+* []( 2,976k) [Funville](https://www.funville.eu/pages/team)
+* []( 3,448k) [HelloMiners](http://hellominers.com/)
+* []( 5,633k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
+* []( 6,180k) [Redstoner](http://redstoner.com/users)
+* []( 6,780k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
+* [](17,551k) [YouCanCraft](https://youcancraft.de)
+* [](12,528k) [ExcaliCube](http://excalicube.net)
+* [](12,663k) [MCUsername](http://mcusername.net/)
 
 -----
 
@@ -66,7 +66,7 @@ Please don't list websites that use Crafatar:
 > Shows Minecraft avatars in **Discourse** forums.
 
 ### [Crafatar Avarars](http://vanillaforums.org/addon/crafatar-plugin)
-> Plugin for **Vanilla 2** forums that uses Minecraft avatars.
+> Plugin for **Vanilla 2** forums that uses Minecraft avatars. *[source code](https://github.com/crafatar/vanilla-forums-crafatar)*
 
 ### [SlackMC](https://github.com/CircuitSoftGroup/SlackMC)
 > Exchange messages between Minecraft and Slack. Works with **BungeeCord**, **Bukkit**, **Sponge**, and **Forge**.
