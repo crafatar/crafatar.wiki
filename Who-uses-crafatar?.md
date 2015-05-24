@@ -20,6 +20,7 @@ Please don't list websites that use Crafatar:
 * [](    12k) [Technic Platform](http://technicpack.net)
 * [](   125k) [The Shotbow Network](http://shotbow.net)
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
+* [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
 * [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
 * []( 1,061k) [Avicus Network](https://avicus.net/staff)
 * []( 1,107k) [Minecraft Name Checker](https://namemc.com)
