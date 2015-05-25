@@ -19,11 +19,11 @@ Please don't list websites that use Crafatar:
 
 * [](    12k) [Technic Platform](http://technicpack.net)
 * [](   125k) [The Shotbow Network](http://shotbow.net)
+* [](   210k) [NameMC](https://namemc.com)
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
 * [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
 * []( 1,061k) [Avicus Network](https://avicus.net/staff)
-* []( 1,107k) [Minecraft Name Checker](https://namemc.com)
 * []( 1,788k) [Minefrost](http://minefrost.net/#team)
 * []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
 * []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
