@@ -76,7 +76,7 @@ Please don't list websites that use Crafatar:
 > A simple Slack to Minecraft chat gateway, works with **vanilla servers**.
 
 ### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
-> **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine
+> **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine. See [demo](http://www.ragecraft.net/skins/).
 
 ### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
 > Edit your skin on the **web** with various overlays and modifications.
