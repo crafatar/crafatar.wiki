@@ -43,7 +43,7 @@ Please don't list websites that use Crafatar:
 # Services & Plugins using Crafatar
 
 ### [Technic Launcher](http://technicpack.net/download)
-> Install thousands of modpacks with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
+> Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
 
 ### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
 > Shows Minecraft avatars and links Minecraft accounts in **XenForo** forums. *[source code](lol768/XenForo-MCASSOC)*
@@ -73,7 +73,7 @@ Please don't list websites that use Crafatar:
 > Exchange messages between Minecraft and Slack. Works with **BungeeCord**, **Bukkit**, **Sponge**, and **Forge**.
 
 ### [wither](https://github.com/qrush/wither)
-> A simple Slack to Minecraft chat gateway, works with **vanilla servers**.
+> A simple **Slack** to Minecraft chat gateway, works with vanilla servers.
 
 ### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
 > **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine. See [demo](http://www.ragecraft.net/skins/).
