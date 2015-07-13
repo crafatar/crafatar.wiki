@@ -40,7 +40,7 @@ Please don't list websites that use Crafatar:
 
 -----
 
-# Services & Plugins using Crafatar
+# Other Services & Plugins using Crafatar
 
 ### [Technic Launcher](http://technicpack.net/download)
 > Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
@@ -80,3 +80,6 @@ Please don't list websites that use Crafatar:
 
 ### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
 > Edit your skin on the **web** with various overlays and modifications.
+
+### [MCPE Skin Studio](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio)
+> **Android** app to discover, search, and download Minecraft PE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
