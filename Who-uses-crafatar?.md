@@ -66,7 +66,7 @@ Please don't list websites that use Crafatar:
 ### [Minecraft Heads](https://github.com/yeahwhat-mc/discourse-yeahwhat/)
 > Shows Minecraft avatars in **Discourse** forums.
 
-### [Crafatar Avarars](http://vanillaforums.org/addon/crafatar-plugin)
+### [Crafatar Avatars](http://vanillaforums.org/addon/crafatar-plugin)
 > Plugin for **Vanilla 2** forums that uses Minecraft avatars. *[source code](https://github.com/crafatar/vanilla-forums-crafatar)*
 
 ### [SlackMC](https://github.com/CircuitSoftGroup/SlackMC)
