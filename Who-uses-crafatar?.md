@@ -31,6 +31,7 @@ Please don't list websites that use Crafatar:
 * []( 2,661k) [MCPE Stuffs](http://www.mcpestuffs.com)
 * []( 2,976k) [Funville](https://www.funville.eu/pages/team)
 * []( 3,448k) [HelloMiners](http://hellominers.com/)
+* []( 4,419k) [Скины для Minecraft](http://skins4mine.ru)
 * []( 5,633k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
 * []( 6,180k) [Redstoner](http://redstoner.com/users)
 * []( 6,780k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
