@@ -19,6 +19,7 @@ Please don't list websites that use Crafatar:
 
 * [](    12k) [Technic Platform](http://technicpack.net)
 * [](   125k) [The Shotbow Network](http://shotbow.net)
+* [](   146k) [Epicube](http://epicube.fr)
 * [](   210k) [NameMC](https://namemc.com)
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
