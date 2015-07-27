@@ -18,6 +18,7 @@ Please don't list websites that use Crafatar:
 -->
 
 * [](    12k) [Technic Platform](http://technicpack.net)
+* [](    24k) [Hypixel](https://hypixel.net) *(internal site)* & [Hypixel Buildteam](http://hpbt.net/about.html)
 * [](   125k) [The Shotbow Network](http://shotbow.net)
 * [](   146k) [Epicube](http://epicube.fr)
 * [](   210k) [NameMC](https://namemc.com)
