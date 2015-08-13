@@ -11,9 +11,9 @@ Prepend the rank in a comment.
 
 If it's not obvious where Crafatar is used on a website, link to a specific page, if possible.
 
-Please don't list websites that use Crafatar:
-- only through one of the plugins listed below
-- for a few hardcoded images when the alexa rank is > 5,000k (there are too many)
+Please do NOT list websites that use Crafatar:
+- only through one of the services listed further down
+- for a few hardcoded images & alexa rank is > 5,000k (there are too many)
 
 -->
 
@@ -42,15 +42,15 @@ Please don't list websites that use Crafatar:
 * [](12,528k) [ExcaliCube](http://excalicube.net)
 * [](12,663k) [MCUsername](http://mcusername.net/)
 
------
 
-# Other Services & Plugins using Crafatar
+# Other Services using Crafatar
+
+## Launchers
 
 ### [Technic Launcher](http://technicpack.net/download)
 > Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
 
-### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
-> Shows Minecraft avatars and links Minecraft accounts in **XenForo** forums. *[source code](lol768/XenForo-MCASSOC)*
+## Server Management
 
 ### [Ban Management](http://dev.bukkit.org/bukkit-plugins/ban-management/)
 > **Bukkit** plugin that allows you to store reasons for bans. Comes with a web frontend including stats and search. *[source code](https://github.com/BanManagement)*
@@ -61,8 +61,10 @@ Please don't list websites that use Crafatar:
 ### [McAdminPanel](http://mcapanel.com/)
 > Manage your **Bukkit** server from your browser. *[source code](https://github.com/TheChillerCraft/AdminPanel)*
 
-### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
-> Greets players on **Bukkit** servers with their avatar in chat. Message and avatar are very customizable. *[source code](https://github.com/TheNathanG/PictureLogin)*
+## Forums
+
+### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
+> Shows Minecraft avatars and links Minecraft accounts in **XenForo** forums. *[source code](lol768/XenForo-MCASSOC)*
 
 ### [MineCraft Avatar](https://xenforo.com/community/resources/nobita-minecraft-avatar.2409/)
 > Downloads avatars and uses them as profile pictures in **XenForo** forums.
@@ -73,11 +75,20 @@ Please don't list websites that use Crafatar:
 ### [Crafatar Avatars](http://vanillaforums.org/addon/crafatar-plugin)
 > Plugin for **Vanilla 2** forums that uses Minecraft avatars. *[source code](https://github.com/crafatar/vanilla-forums-crafatar)*
 
+## Slack
+
 ### [SlackMC](https://github.com/CircuitSoftGroup/SlackMC)
 > Exchange messages between Minecraft and Slack. Works with **BungeeCord**, **Bukkit**, **Sponge**, and **Forge**.
 
 ### [wither](https://github.com/qrush/wither)
 > A simple **Slack** to Minecraft chat gateway, works with vanilla servers.
+
+## Server Plugins
+
+### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
+> Greets players on **Bukkit** servers with their avatar in chat. Message and avatar are very customizable. *[source code](https://github.com/TheNathanG/PictureLogin)*
+
+## Other
 
 ### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
 > **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine. See [demo](http://www.ragecraft.net/skins/).
@@ -87,3 +98,7 @@ Please don't list websites that use Crafatar:
 
 ### [MCPE Skin Studio](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio)
 > **Android** app to discover, search, and download Minecraft PE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
+
+-----
+
+Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
