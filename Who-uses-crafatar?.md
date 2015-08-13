@@ -83,6 +83,9 @@ Please do NOT list websites that use Crafatar:
 ### [wither](https://github.com/qrush/wither)
 > A simple **Slack** to Minecraft chat gateway, works with vanilla servers.
 
+### [MinecraftSlackIntegration](https://github.com/Skeggiold/MinecraftSlackIntegration)
+>  Provides an interface between a Minecraft server chat and **Slack**.
+
 ## Server Plugins
 
 ### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
