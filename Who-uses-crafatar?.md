@@ -23,6 +23,7 @@ Please do NOT list websites that use Crafatar:
 * [](   125k) [The Shotbow Network](http://shotbow.net)
 * [](   146k) [Epicube](http://epicube.fr)
 * [](   210k) [NameMC](https://namemc.com)
+* [](   366k) [Saico PVP](http://saicopvp.com/)
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
 * [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
