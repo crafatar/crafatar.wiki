@@ -104,6 +104,9 @@ Please do NOT list websites that use Crafatar:
 ### [MCPE Skin Studio](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio)
 > **Android** app to discover, search, and download Minecraft PE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
 
+### [SkinPort](https://minecraft.curseforge.com/mc-mods/234948-skinport)
+> **Minecraft 1.7.10** mod that adds support for 1.8 skins. *[source code](https://github.com/zlainsama/SkinPort)*
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
