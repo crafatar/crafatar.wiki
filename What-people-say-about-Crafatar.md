@@ -30,3 +30,6 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [Dannyps](https://forums.spongepowered.org/t/crafatar-a-new-minecraft-avatar-service/4964/22):
 > I'd like to congratulate you on this project, it's just awesome! Keep up the good work :smile:
+
+[CoderTim_](https://twitter.com/codertim_/status/602682146793349120):
+> You guys provide such a useful service!
