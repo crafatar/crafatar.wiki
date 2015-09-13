@@ -33,3 +33,6 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [CoderTim_](https://twitter.com/codertim_/status/602682146793349120):
 > You guys provide such a useful service!
+
+[FerusGrim](https://twitter.com/FerusGrim/status/642824817683656704):
+> It's so beautiful. <3
