@@ -28,6 +28,7 @@ Please do NOT list websites that use Crafatar:
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
 * [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
+* []( 1,015k) [Frostcast](https://www.frostcast.net/)
 * []( 1,061k) [Avicus Network](https://avicus.net/staff)
 * []( 1,410k) [MyFTB.de](http://myftb.de/online/)
 * []( 1,788k) [Minefrost](http://minefrost.net/#team)
