@@ -54,6 +54,9 @@ Please do NOT list websites that use Crafatar:
 ### [Technic Launcher](http://technicpack.net/download)
 > Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
 
+### [MultiMC5](http://multimc.org)
+> MultiMC is a free, open source launcher for Minecraft, managed by [@Forkk13](https://twitter.com/forkk13), [@peterixxx](https://twitter.com/peterixxx) and [@voxelcarrot](https://twitter.com/voxelcarrot). It allows you to have multiple, separate instances of Minecraft (each with their own mods, texture packs, saves, etc) and helps you manage them and their associated options with a simple interface. *[source code](https://github.com/MultiMC/MultiMC5)*
+
 ## Server Management
 
 ### [Ban Management](http://dev.bukkit.org/bukkit-plugins/ban-management/)
