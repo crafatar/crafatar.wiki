@@ -18,7 +18,7 @@ Please do NOT list websites that use Crafatar:
 -->
 
 * [](    12k) [Technic Platform](http://technicpack.net)
-* [](    24k) [Hypixel](https://hypixel.net) *(internal site)* & [Hypixel Buildteam](http://hpbt.net/about.html)
+* [](    24k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
 * [](    77k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
 * [](    82k) [MC Index](https://minecraft-index.com)
 * [](   125k) [The Shotbow Network](http://shotbow.net)
