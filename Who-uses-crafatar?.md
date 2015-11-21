@@ -34,6 +34,7 @@ Please do NOT list websites that use Crafatar:
 * []( 1,015k) [Frostcast](https://www.frostcast.net/)
 * []( 1,061k) [Avicus Network](https://avicus.net/staff)
 * []( 1,410k) [MyFTB.de](http://myftb.de/online/)
+* []( 1,433k) [FusionCraft](http://fusioncraft.it/) (Staff tool)
 * []( 1,788k) [Minefrost](http://minefrost.net/#team)
 * []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
 * []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
