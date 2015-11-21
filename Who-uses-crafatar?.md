@@ -5,6 +5,9 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 # Websites using Crafatar
 
 <!--
+#####################
+# PLEASE READ FIRST #
+#####################
 
 Please sort this list by global alexa rank: https://www.alexa.com/siteinfo
 Prepend the rank/1000 in a comment.
@@ -16,6 +19,7 @@ Please do NOT list websites that use Crafatar:
 - only through one of the services listed further down
 - for hardcoded images where alexa rank is > 1,000k (1M) (there are too many)
 
+#####################
 -->
 
 * [](   16k) [Technic Platform](http://technicpack.net)
