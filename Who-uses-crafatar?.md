@@ -7,49 +7,46 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 <!--
 
 Please sort this list by global alexa rank: https://www.alexa.com/siteinfo
-Prepend the rank in a comment.
+Prepend the rank/1000 in a comment.
 
 If it's not obvious where Crafatar is used on a website, link to a specific page, if possible.
 
 Please do NOT list websites that use Crafatar:
+- with alexa rank > 10,000k (10M)
 - only through one of the services listed further down
-- for a few hardcoded images & alexa rank is > 5,000k (there are too many)
+- for hardcoded images where alexa rank is > 5,000k (5M) (there are too many)
 
 -->
 
-* [](    12k) [Technic Platform](http://technicpack.net)
-* [](    24k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
-* [](    77k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
-* [](    82k) [MC Index](https://minecraft-index.com)
-* [](   125k) [The Shotbow Network](http://shotbow.net)
-* [](   146k) [Epicube](http://epicube.fr)
-* [](   210k) [NameMC](https://namemc.com)
-* [](   213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
-* [](   366k) [Saico PVP](http://saicopvp.com/)
-* [](   379k) [The Nexus](https://thenexusmc.com/)
-* [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
-* [](   428k) [Cosmic PVP](http://buy.cosmicpvp.me/)
-* [](   478k) [Play Mindcrack](http://playmindcrack.com/highscores)
-* [](   532k) [Replay Mod](https://www.replaymod.com/)
-* []( 1,015k) [Frostcast](https://www.frostcast.net/)
-* []( 1,061k) [Avicus Network](https://avicus.net/staff)
-* []( 1,410k) [MyFTB.de](http://myftb.de/online/)
-* []( 1,433k) [FusionCraft](http://fusioncraft.it/) (Staff tool)
-* []( 1,788k) [Minefrost](http://minefrost.net/#team)
-* []( 2,014k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
-* []( 2,397k) [MineShop](http://www.mineshop.fr/acheter#acheter)
-* []( 2,579k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
-* []( 2,661k) [MCPE Stuffs](http://www.mcpestuffs.com)
-* []( 2,976k) [Funville](https://www.funville.eu/pages/team)
-* []( 3,448k) [HelloMiners](http://hellominers.com/)
-* []( 4,419k) [Скины для Minecraft](http://skins4mine.ru)
-* []( 5,633k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
-* []( 6,180k) [Redstoner](http://redstoner.com/users)
-* []( 6,780k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
-* [](17,551k) [YouCanCraft](https://youcancraft.de)
-* [](12,528k) [ExcaliCube](http://excalicube.net)
-* [](12,663k) [MCUsername](http://mcusername.net/)
-
+* [](   16k) [Technic Platform](http://technicpack.net)
+* [](   28k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
+* [](   81k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
+* [](   93k) [MC Index](https://minecraft-index.com)
+* [](   98k) [NameMC](https://namemc.com)
+* [](  145k) [The Shotbow Network](http://shotbow.net)
+* [](  149k) [Epicube](http://epicube.fr)
+* [](  213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
+* [](  216k) [Cosmic PVP](http://buy.cosmicpvp.me/)
+* [](  371k) [The Nexus](https://thenexusmc.com/)
+* [](  410k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
+* [](  563k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
+* [](  653k) [Скины для Minecraft](http://skins4mine.ru)
+* [](  692k) [Replay Mod](https://www.replaymod.com/)
+* [](  780k) [Saico PVP](http://saicopvp.com/)
+* [](  864k) [MyFTB.de](http://myftb.de/online/)
+* [](1,013k) [HelloMiners](http://hellominers.com/)
+* [](1,040k) [MineShop](http://www.mineshop.fr/acheter#acheter)
+* [](1,102k) [Funville](https://www.funville.eu/pages/team)
+* [](1,152k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
+* [](1,280k) [Frostcast](https://www.frostcast.net/)
+* [](1,433k) [FusionCraft](http://fusioncraft.it/) (Staff tool)
+* [](1,894k) [Play Mindcrack](http://playmindcrack.com/highscores)
+* [](2,370k) [MCPE Stuffs](http://www.mcpestuffs.com)
+* [](2,925k) [Avicus Network](https://avicus.net/staff)
+* [](4,244k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
+* [](4,291k) [YouCanCraft](https://youcancraft.de)
+* [](4,679k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
+* [](7,967k) [MCUsername](http://mcusername.net/)
 
 # Other Services using Crafatar
 
