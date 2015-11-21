@@ -24,6 +24,7 @@ Please do NOT list websites that use Crafatar:
 * [](   125k) [The Shotbow Network](http://shotbow.net)
 * [](   146k) [Epicube](http://epicube.fr)
 * [](   210k) [NameMC](https://namemc.com)
+* [](   213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
 * [](   366k) [Saico PVP](http://saicopvp.com/)
 * [](   379k) [The Nexus](https://thenexusmc.com/)
 * [](   384k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
