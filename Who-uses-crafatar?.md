@@ -14,7 +14,7 @@ If it's not obvious where Crafatar is used on a website, link to a specific page
 Please do NOT list websites that use Crafatar:
 - with alexa rank > 10,000k (10M)
 - only through one of the services listed further down
-- for hardcoded images where alexa rank is > 5,000k (5M) (there are too many)
+- for hardcoded images where alexa rank is > 1,000k (1M) (there are too many)
 
 -->
 
