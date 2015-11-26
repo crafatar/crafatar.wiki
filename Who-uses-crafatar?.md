@@ -117,6 +117,9 @@ Please do NOT list websites that use Crafatar:
 ### [SkinPort](https://minecraft.curseforge.com/mc-mods/234948-skinport)
 > **Minecraft 1.7.10** mod that adds support for 1.8 skins. *[source code](https://github.com/zlainsama/SkinPort)*
 
+### [Minecraft Server Ping](http://mcping.rgghgh.com/)
+> HTML5 web app to check your **server status**.
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
