@@ -64,6 +64,9 @@ Please do NOT list websites that use Crafatar:
 
 ## Server Management
 
+### [SpaceCP](https://spacecp.net)
+> Web based "no-nonse game server management panel"
+
 ### [Ban Management](http://dev.bukkit.org/bukkit-plugins/ban-management/)
 > **Bukkit** plugin that allows you to store reasons for bans. Comes with a web frontend including stats and search. *[source code](https://github.com/BanManagement)*
 
