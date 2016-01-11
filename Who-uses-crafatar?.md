@@ -49,6 +49,7 @@ Please do NOT list websites that use Crafatar:
 * [](2,925k) [Avicus Network](https://avicus.net/staff)
 * [](4,244k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
 * [](4,291k) [YouCanCraft](https://youcancraft.de)
+* [](4,469k) [GuildMaster](https://gm.thedestruc7i0n.ca)
 * [](4,679k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
 * [](7,967k) [MCUsername](http://mcusername.net/)
 
