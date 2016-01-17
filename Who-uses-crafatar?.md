@@ -110,6 +110,14 @@ Please do NOT list websites that use Crafatar:
 ### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
 > Greets players on **Bukkit** servers with their avatar in chat. Message and avatar are very customizable. *[source code](https://github.com/TheNathanG/PictureLogin)*
 
+## Mobile Apps
+
+### [MCPE Skin Studio](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio) for Android
+> Discover, search, and download MCPE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
+
+### [Skinseed](https://itunes.apple.com/us/developer/jason-taylor/id578030813) for iOS
+> Discover, search, and edit MC + MCPE skins.
+
 ## Other
 
 ### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
@@ -117,9 +125,6 @@ Please do NOT list websites that use Crafatar:
 
 ### [MC Skinit](https://github.com/Jake0oo0/mc_skinit)
 > Edit your skin on the **web** with various overlays and modifications.
-
-### [MCPE Skin Studio](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio)
-> **Android** app to discover, search, and download Minecraft PE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
 
 ### [SkinPort](https://minecraft.curseforge.com/mc-mods/234948-skinport)
 > **Minecraft 1.7.10** mod that adds support for 1.8 skins. *[source code](https://github.com/zlainsama/SkinPort)*
