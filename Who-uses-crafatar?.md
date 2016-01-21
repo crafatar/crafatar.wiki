@@ -31,7 +31,6 @@ Please do NOT list websites that use Crafatar:
 * [](  149k) [Epicube](http://epicube.fr)
 * [](  213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
 * [](  216k) [Cosmic PVP](http://buy.cosmicpvp.me/)
-* [](  371k) [The Nexus](https://thenexusmc.com/)
 * [](  410k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](  563k) [Terraconia](http://terraconia.de/forum/index.php/Thread/878-Probleme-mit-der-Website-dem-Forum/?postID=8192#post8192)
 * [](  653k) [Скины для Minecraft](http://skins4mine.ru)
