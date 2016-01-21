@@ -80,6 +80,8 @@ Please do NOT list websites that use Crafatar:
 ### [McAdminPanel](http://mcapanel.com/)
 > Manage your **Bukkit** server from your browser. *[source code](https://github.com/TheChillerCraft/AdminPanel)*
 
+### [AdminGyzie](https://github.com/Gyzie/AdminGyzie)
+> A **vanilla** Minecraft admin panel. *[source code](https://github.com/Gyzie/AdminGyzie)*
 ## Forums
 
 ### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
