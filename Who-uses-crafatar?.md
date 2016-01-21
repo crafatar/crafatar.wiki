@@ -82,6 +82,8 @@ Please do NOT list websites that use Crafatar:
 
 ### [AdminGyzie](https://github.com/Gyzie/AdminGyzie)
 > A **vanilla** Minecraft admin panel. *[source code](https://github.com/Gyzie/AdminGyzie)*
+
+
 ## Forums
 
 ### [AssociationMc](https://xenforo.com/community/resources/associationmc.3232/)
