@@ -23,11 +23,11 @@ Please do NOT list websites that use Crafatar:
 -->
 
 * [](   16k) [Technic Platform](http://technicpack.net)
-* [](   28k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
+* [](   22k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
 * [](   81k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
 * [](   93k) [MC Index](https://minecraft-index.com)
 * [](   98k) [NameMC](https://namemc.com)
-* [](  145k) [The Shotbow Network](http://shotbow.net)
+* [](  130k) [Shotbow](http://shotbow.net)
 * [](  149k) [Epicube](http://epicube.fr)
 * [](  213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
 * [](  216k) [Cosmic PVP](http://buy.cosmicpvp.me/)
