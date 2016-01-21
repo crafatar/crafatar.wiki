@@ -4,7 +4,7 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 <!-- Please add new quotes at the botom -->
 
-[The Shotbow Network](https://twitter.com/ShotbowNetwork/status/565201303555829762):
+[Shotbow](https://twitter.com/ShotbowNetwork/status/565201303555829762):
 > Crafatar is the best at what it does.
 
 [Rileriscool](https://twitter.com/rileriscool/status/562057234986065921):
