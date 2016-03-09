@@ -23,13 +23,13 @@ Please do NOT list websites that use Crafatar:
 -->
 
 * [](   16k) [Technic Platform](http://technicpack.net)
-* [](   16k) [Apex Minecraft Hosting](https://apexminecrafthosting.com)
 * [](   22k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
 * [](   81k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
 * [](   93k) [MC Index](https://minecraft-index.com)
 * [](   98k) [NameMC](https://namemc.com)
 * [](  130k) [Shotbow](http://shotbow.net)
 * [](  149k) [Epicube](http://epicube.fr)
+* [](  196k) [Apex Minecraft Hosting](https://apexminecrafthosting.com)
 * [](  213k) [WynnCraft](https://wynncraft.com/) (Staff panel)
 * [](  216k) [Cosmic PVP](http://buy.cosmicpvp.me/)
 * [](  410k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
