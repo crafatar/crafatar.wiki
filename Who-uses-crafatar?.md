@@ -23,6 +23,7 @@ Please do NOT list websites that use Crafatar:
 -->
 
 * [](   16k) [Technic Platform](http://technicpack.net)
+ 8,133
 * [](   22k) [Hypixel](https://hypixel.net) & [Hypixel Buildteam](http://hpbt.net/about.html)
 * [](   81k) [Minecraft-Server.eu](https://minecraft-server.eu/tools/skins)
 * [](   93k) [MC Index](https://minecraft-index.com)
@@ -51,6 +52,7 @@ Please do NOT list websites that use Crafatar:
 * [](4,291k) [YouCanCraft](https://youcancraft.de)
 * [](4,469k) [GuildMaster](https://gm.thedestruc7i0n.ca)
 * [](4,679k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
+* [](6,251k) [Kratous / MinigameMC](https://kratous.net/)
 * [](7,967k) [MCUsername](http://mcusername.net/)
 
 # Other Services using Crafatar
