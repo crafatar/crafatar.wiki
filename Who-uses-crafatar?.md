@@ -40,6 +40,7 @@ Please do NOT list websites that use Crafatar:
 * [](  653k) [Скины для Minecraft](http://skins4mine.ru)
 * [](  692k) [Replay Mod](https://www.replaymod.com/)
 * [](  780k) [Saico PVP](http://saicopvp.com/)
+* [](  822k) [MineHQ's HCTeams](https://www.hcteams.com/)
 * [](  864k) [MyFTB.de](http://myftb.de/online/)
 * [](1,013k) [HelloMiners](http://hellominers.com/)
 * [](1,040k) [MineShop](http://www.mineshop.fr/acheter#acheter)
