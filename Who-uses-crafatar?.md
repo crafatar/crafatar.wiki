@@ -142,7 +142,7 @@ Please do NOT list websites that use Crafatar:
 > HTML5 web app to check your **server status**.
 
 ### [Enjin Minecraft Avatar Fix](https://chrome.google.com/webstore/detail/enjin-minecraft-avatar-fi/diimdmlhapikpehpakeamfplinnhjmef)
-> **Google Chrome extension** that fixes 1.8 skins on Enjin *[source code](https://github.com/w00tmast3r/enjin-minecraft-fix)*
+> **Google Chrome extension** that fixes 1.8 skins on Enjin. *[source code](https://github.com/w00tmast3r/enjin-minecraft-fix)*
 
 -----
 
