@@ -36,3 +36,6 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [FerusGrim](https://twitter.com/FerusGrim/status/642824817683656704):
 > It's so beautiful. <3
+
+[SenceServers](https://twitter.com/SenceServers/status/697132506626265089)
+> We couldn't believe how flawless your API is, Good job!
