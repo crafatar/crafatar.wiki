@@ -141,6 +141,9 @@ Please do NOT list websites that use Crafatar:
 ### [Minecraft Server Ping](http://mcping.rgghgh.com/)
 > HTML5 web app to check your **server status**.
 
+### [Enjin Minecraft Avatar Fix](https://chrome.google.com/webstore/detail/enjin-minecraft-avatar-fi/diimdmlhapikpehpakeamfplinnhjmef)
+> **Google Chrome extension** that fixes 1.8 skins on Enjin *[source code](https://github.com/w00tmast3r/enjin-minecraft-fix)*
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
