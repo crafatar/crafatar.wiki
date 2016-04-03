@@ -47,6 +47,7 @@ Please do NOT list websites that use Crafatar:
 * [](1,102k) [Funville](https://www.funville.eu/pages/team)
 * [](1,152k) [Timolia](http://www.timolia.de/members/team-games/administratoren-games)
 * [](1,280k) [Frostcast](https://www.frostcast.net/)
+* [](1,430k) [MC-Servers.org](http://mc-servers.org/)
 * [](1,433k) [FusionCraft](http://fusioncraft.it/) (Staff tool)
 * [](1,894k) [Play Mindcrack](http://playmindcrack.com/highscores)
 * [](2,370k) [MCPE Stuffs](http://www.mcpestuffs.com)
