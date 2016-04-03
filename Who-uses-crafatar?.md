@@ -51,6 +51,7 @@ Please do NOT list websites that use Crafatar:
 * [](1,894k) [Play Mindcrack](http://playmindcrack.com/highscores)
 * [](2,370k) [MCPE Stuffs](http://www.mcpestuffs.com)
 * [](2,925k) [Avicus Network](https://avicus.net/staff)
+* [](4,167k) [Minehut Network](https://minehut.com/)
 * [](4,244k) [mcmonkey Skin Search](http://mcmonkey.org/denizen/skin/regex:.+)
 * [](4,291k) [YouCanCraft](https://youcancraft.de)
 * [](4,469k) [GuildMaster](https://gm.thedestruc7i0n.ca)
