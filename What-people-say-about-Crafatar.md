@@ -39,3 +39,6 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [SenceServers](https://twitter.com/SenceServers/status/697132506626265089)
 > We couldn't believe how flawless your API is, Good job!
+
+[@lukechatton](https://github.com/lukechatton)
+> I can’t tell you how much Crafatar helped me along the way! You guys do some amazing work.
