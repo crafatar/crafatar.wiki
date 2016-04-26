@@ -146,6 +146,9 @@ Please do NOT list websites that use Crafatar:
 ### [Enjin Minecraft Avatar Fix](https://chrome.google.com/webstore/detail/enjin-minecraft-avatar-fi/diimdmlhapikpehpakeamfplinnhjmef)
 > **Google Chrome extension** that fixes 1.8 skins on Enjin. *[source code](https://github.com/w00tmast3r/enjin-minecraft-fix)*
 
+### [SkinGrabber Twitter Bot](http://skin.elchris.tk/)
+> **A Twitter Bot** that allows you anytime to get skins in different ways.
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
