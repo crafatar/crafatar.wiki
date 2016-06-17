@@ -42,3 +42,6 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [@lukechatton](https://github.com/lukechatton)
 > I can’t tell you how much Crafatar helped me along the way! You guys do some amazing work.
+
+[BeanBlockz](https://twitter.com/BeanBlockz/status/743927789422845952)
+> Thanks for providing us with such a reliable service :)
