@@ -120,6 +120,11 @@ Please do NOT list websites that use Crafatar:
 ### [MinecraftSlackIntegration](https://github.com/Skeggiold/MinecraftSlackIntegration)
 >  Provides an interface between a Minecraft server chat and **Slack**.
 
+## Discord
+
+### [Plumeria](https://github.com/sk89q/Plumeria)
+> Extensible Discord bot with tons of features
+
 ## Server Plugins
 
 ### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
