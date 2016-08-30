@@ -123,7 +123,7 @@ Please do NOT list websites that use Crafatar:
 ## Discord
 
 ### [Plumeria](https://github.com/sk89q/Plumeria)
-> Extensible Discord bot with tons of features
+>  A powerful and extensible Discord bot with command piping 
 
 ## Server Plugins
 
