@@ -63,8 +63,6 @@ Please do NOT list websites that use Crafatar:
 * [](4,679k) [CraftFriends](http://www.craftfriends.fr/?post_type=forum)
 * [](6,251k) [Kratous / MinigameMC](https://kratous.net/)
 * [](7,967k) [MCUsername](http://mcusername.net/)
-* [](7,967k) [MC Server Pinger](http://mcping.rgghgh.com/)
-* [](7,967k) [Mute Pack Generator](http://mc.rgghgh.com/) (Stats page)
 
 # Other Services using Crafatar
 
