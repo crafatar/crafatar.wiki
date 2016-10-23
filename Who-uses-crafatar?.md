@@ -99,6 +99,9 @@ Please do NOT list websites that use Crafatar:
 ### [MineCraft Avatar](https://xenforo.com/community/resources/nobita-minecraft-avatar.2409/)
 > Downloads avatars and uses them as profile pictures in **XenForo** forums.
 
+### [MineSync](https://xenforo.com/community/resources/minesync.4760/)
+> Integrates your Minecraft server with your **XenForo** forum, syncs ranks and links players.
+
 ### [Minecraft Heads](https://github.com/yeahwhat-mc/discourse-yeahwhat/)
 > Shows Minecraft avatars in **Discourse** forums.
 
