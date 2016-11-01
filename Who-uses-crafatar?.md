@@ -37,6 +37,7 @@ Please do NOT list websites that use Crafatar:
 * [](  260k) [Arkham Network](https://arkhamnetwork.org/)
 * [](  267k) [Alt Dispenser](https://altdispenser.net)
 * [](  272k) [SkinMe](http://www.skinme.cc/)
+* [](  320k) [MCUUID](https://mcuuid.net/)
 * [](  408k) [GGServers](https://ggservers.com/)
 * [](  410k) [World Of Minecraft](https://www.worldofminecraft.com/WoM_Staff)
 * [](  505k) [MineHQ](https://www.minehq.com/hcteams/leaderboards)
