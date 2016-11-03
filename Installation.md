@@ -25,7 +25,7 @@ For persistent images and logs:
 dokku docker-options:add crafatar deploy "-v /var/lib/crafatar/images:/app/images"
 dokku docker-options:add crafatar deploy "-v /var/log/crafatar:/app/logs"
 ```
-If you want to listen on extra domains:
+If you want to listen on additional domains:
 ```shell
 dokku domains crafatar:add example.com
 ```
