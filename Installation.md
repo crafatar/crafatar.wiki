@@ -1,4 +1,4 @@
-Have a look at [crafatar/setup](https://github.com/crafatar/setup) to see how we set things up at Crafatar.
+Have a look at [crafatar/setup](https://github.com/crafatar/setup) to see how we set things up at crafatar.com.
 
 
 ## Installation on your machine
