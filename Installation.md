@@ -2,7 +2,7 @@ Have a look at [crafatar/setup](https://github.com/crafatar/setup) to see how we
 
 
 ## Installation on your machine
-* Use io.js 2.5
+* Install npm and nodejs
 * [Install](https://github.com/Automattic/node-canvas/wiki) Cairo.
 * `npm install`
 * Start `redis-server`
