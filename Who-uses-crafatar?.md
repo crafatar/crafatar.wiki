@@ -58,7 +58,7 @@ Please do NOT list websites:
 ## Server Management
 
 ### [SMpicnic](https://smpicnic.serverminer.com/)
-> ServerMiner's web based "multiplayer control panel". *See [screenshots](https://twitter.com/search?q=smpicnic%20since%3A2015-11-01&src=typd)*
+> ServerMiner's web based "multiplayer control panel". *See [screenshot](https://twitter.com/ServerMiner/status/672115835645898752)*
 
 ### [SpaceCP](https://spacecp.net)
 > Web based "no-nonse game server management panel"
