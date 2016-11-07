@@ -35,8 +35,8 @@ Please do NOT list websites:
 | [Shotbow][]                 | [Epicube][]                  | [Apex Minecraft Hosting][]  |
 | [WynnCraft][] (Staff panel) | [Cosmic PVP][]               | [Plancke][]                 |
 | [Arkham Network][]          | [Alt Dispenser][]            | [SkinMe][]                  |
-| [MCUUID][]                  | [GGServers][]                | [World Of Minecraft][]      |
-| [MineHQ][]                  | [BeanBlockz][]               | [Terraconia][]              |
+| [MCUUID][]                  | [MineHQ][]                   | [GGServers][]               |
+| [World Of Minecraft][]      | [BeanBlockz][]               | [Terraconia][]              |
 | [Скины для Minecraft][]     | [Replay Mod][]               | [Saico PVP][]               |
 | [MyFTB.de][]                | [HelloMiners][]              | [MineShop][]                |
 | [Funville][]                | [Timolia][]                  | [Frostcast][]               |
@@ -161,9 +161,9 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [Alt Dispenser]:          https://altdispenser.net                                       "267k"
 [SkinMe]:                 http://www.skinme.cc/                                          "272k"
 [MCUUID]:                 https://mcuuid.net/                                            "320k"
+[MineHQ]:                 https://www.minehq.com/hcteams/leaderboards                    "356k"
 [GGServers]:              https://ggservers.com/                                         "408k"
 [World Of Minecraft]:     https://www.worldofminecraft.com/WoM_Staff                     "410k"
-[MineHQ]:                 https://www.minehq.com/hcteams/leaderboards                    "505k"
 [BeanBlockz]:             https://beanblockz.com/bans/                                   "523k"
 [Terraconia]:             http://terraconia.de/                                          "563k"
 [Скины для Minecraft]:    http://skins4mine.ru                                           "653k"
