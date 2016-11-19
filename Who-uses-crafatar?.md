@@ -138,6 +138,9 @@ Please do NOT list websites:
 ### [SkinGrabber Twitter Bot](http://skin.elchris.tk/)
 > **A Twitter Bot** that allows you anytime to get skins in different ways.
 
+### [Minecraft Skin Viewer](http://www.planetminecraft.com/mod/minecraft-skin-viewer-3628826/)
+> A Minecraft skin viewer made by jtrent238.
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
