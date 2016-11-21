@@ -45,3 +45,7 @@ This is a list of quotes and feedback about Crafatar, found on the Internets.
 
 [BeanBlockz](https://twitter.com/BeanBlockz/status/743927789422845952)
 > Thanks for providing us with such a reliable service :)
+
+[Adam "McSlushie" Lower](https://github.com/crafatar/crafatar/wiki/Credit/a8f37373531b1d2c2cb3557ba809542a2ed81626)
+> I can only imagine the time put into a project like this. _[…]_  
+> You deserve way more popularity
