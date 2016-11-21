@@ -144,6 +144,9 @@ Please do NOT list websites:
 ### [Minecraft Skin Viewer](http://www.planetminecraft.com/mod/minecraft-skin-viewer-3628826/)
 > A Minecraft skin viewer made by jtrent238.
 
+### [mc.stormheart.net](http://mc.stormheart.net/)
+> Animated **WebGL** skin viewer and server info. *[source code](https://github.com/Nutiler/minecraft-web)*
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
