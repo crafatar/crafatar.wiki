@@ -110,6 +110,9 @@ Please do NOT list websites:
 ### [PictureLogin](http://www.spigotmc.org/resources/picture-login.4514/)
 > Greets players on **Bukkit** servers with their avatar in chat. Message and avatar are very customizable. *[source code](https://github.com/TheNathanG/PictureLogin)*
 
+### [OpenAudioMc](https://www.spigotmc.org/resources/openaudiomc.30691/)
+> Feature-rich audio plugin for **Bukkit** servers with a web interface. *[source code](https://github.com/Mindgamesnl/OpenAudioMc)* 
+
 ## Mobile Apps
 
 ### [Skins for Minecraft](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio) for Android
