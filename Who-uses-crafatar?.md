@@ -123,6 +123,9 @@ Please do NOT list websites:
 
 ## Other
 
+### [MCUUID](https://mcuuid.com/)
+> Look up MC usernames and UUIDs, check if a server is blacklisted and other misc APIs. *[github](https://github.com/incrementing/mcuuid)*
+
 ### [3D Minecraft Skin Viewer](https://github.com/earthiverse/3D-Minecraft-Skin-Viewer)
 > **WebGL** based Skin Viewer using Three.Js' HTML5 3D Engine. See [demo](http://www.ragecraft.net/skins/).
 
