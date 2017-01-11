@@ -194,6 +194,7 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [MCPE Stuffs]:            http://www.mcpestuffs.com                                      "2,370k"
 [Avicus Network]:         https://avicus.net/staff                                       "2,925k"
 [Minehut Network]:        https://minehut.com/                                           "4,167k"
+[Xinscraft.nl]:           http://xinscraft.nl/                                           "4,206k"
 [mcmonkey Skin Search]:   http://mcmonkey.org/denizen/skin/regex:.+                      "4,244k"
 [YouCanCraft]:            https://youcancraft.de                                         "4,291k"
 [GuildMaster]:            https://gm.thedestruc7i0n.ca                                   "4,469k"
