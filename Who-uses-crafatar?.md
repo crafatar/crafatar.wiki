@@ -39,7 +39,7 @@ Please do NOT list websites:
 | [World Of Minecraft][]      | [BeanBlockz][]               | [Terraconia][]              |
 | [Скины для Minecraft][]     | [Replay Mod][]               | [Saico PVP][]               |
 | [MyFTB.de][]                | [HelloMiners][]              | [MineShop][]                |
-| [Funville][]                | [Timolia][]                  | [Frostcast][]               |
+| [Funville][]                | [Timolia][] (Staff tool)     | [Frostcast][]               |
 | [MC-Servers.org][]          | [FusionCraft][] (Staff tool) | [Play Mindcrack][]          |
 | [MCPE Stuffs][]             | [Avicus Network][]           | [Minehut Network][]         |
 | [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
@@ -186,7 +186,7 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [HelloMiners]:            http://hellominers.com/                                        "1,013k"
 [MineShop]:               http://www.mineshop.fr/acheter#acheter                         "1,040k"
 [Funville]:               https://www.funville.eu/pages/team                             "1,102k"
-[Timolia]:                http://www.timolia.de/members/team-games/administratoren-games "1,152k"
+[Timolia]:                http://www.timolia.de/                                         "1,152k"
 [Frostcast]:              https://www.frostcast.net/                                     "1,280k"
 [MC-Servers.org]:         http://mc-servers.org/                                         "1,430k"
 [FusionCraft]:            http://fusioncraft.it/                                         "1,433k"
