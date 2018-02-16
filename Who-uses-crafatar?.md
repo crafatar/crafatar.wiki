@@ -45,7 +45,6 @@ Please do NOT list websites:
 | [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
 | [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
 | [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
-| [Nearvanilla.com][]         |                              |                             |
 
 # Other Services using Crafatar
 
@@ -176,8 +175,10 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [SkinMe]:                 http://www.skinme.cc/                                          "272k"
 [MCUUID]:                 https://mcuuid.net/                                            "320k"
 [MineHQ]:                 https://www.minehq.com/hcteams/leaderboards                    "356k"
+[Snapcraft.net]:          https://snapcraft.net/                                         "386k"
 [GGServers]:              https://ggservers.com/                                         "408k"
 [World Of Minecraft]:     https://www.worldofminecraft.com/WoM_Staff                     "410k"
+[Becto.net]:              https://becto.net/                                             "430k"
 [BeanBlockz]:             https://beanblockz.com/bans/                                   "523k"
 [Terraconia]:             http://terraconia.de/                                          "563k"
 [Скины для Minecraft]:    http://skins4mine.ru                                           "653k"
