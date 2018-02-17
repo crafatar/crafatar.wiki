@@ -151,6 +151,9 @@ Please do NOT list websites:
 ### [mc.stormheart.net](http://mc.stormheart.net/)
 > Animated **WebGL** skin viewer and server info. *[source code](https://github.com/Nutiler/minecraft-web)*
 
+### [Skin Fixer](https://www.curseforge.com/minecraft/mc-mods/skin-fixer)
+> Fixes the no skin issue that Minecraft 1.6.4 clients face. *[source code](https://github.com/Sm0keySa1m0n/skin-fixer)*
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
