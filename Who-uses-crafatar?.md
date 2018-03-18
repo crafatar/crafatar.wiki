@@ -38,13 +38,14 @@ Please do NOT list websites:
 | [MCUUID][]                  | [MineHQ][]                   | [GGServers][]               |
 | [World Of Minecraft][]      | [BeanBlockz][]               | [Terraconia][]              |
 | [Скины для Minecraft][]     | [Replay Mod][]               | [Saico PVP][]               |
-| [MyFTB.de][]                | [HelloMiners][]              | [MineShop][]                |
-| [Funville][]                | [Timolia][] (Staff tool)     | [Frostcast][]               |
-| [MC-Servers.org][]          | [FusionCraft][] (Staff tool) | [Play Mindcrack][]          |
-| [MCPE Stuffs][]             | [Avicus Network][]           | [Minehut Network][]         |
-| [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
-| [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
-| [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
+| [MyFTB.de][]                | [MCSkinHistory][]            | [HelloMiners][]             |
+| [MineShop][]                | [Funville][]                 | [Timolia][] (Staff tool)    |
+| [Frostcast][]               | [MC-Servers.org][]           | [FusionCraft][] (Staff tool)|
+| [Play Mindcrack][]          | [MCPE Stuffs][]              | [Avicus Network][]          |
+| [Minehut Network][]         | [mcmonkey Skin Search][]     | [YouCanCraft][]             |
+| [GuildMaster][]             | [CraftFriends][]             | [Kratous / MinigameMC][]    |
+| [MCUsername][]              | [Xinscraft.nl][]             | [Becto.net][]               |
+| [Snapcraft.net][]           |                              |                             |
 
 # Other Services using Crafatar
 
@@ -188,6 +189,7 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [Replay Mod]:             https://www.replaymod.com/                                     "692k"
 [Saico PVP]:              http://saicopvp.com/                                           "780k"
 [MyFTB.de]:               http://myftb.de/online/                                        "864k"
+[MCSkinHistory]:          https://mcskinhistory.com                                      "876k"
 [HelloMiners]:            http://hellominers.com/                                        "1,013k"
 [MineShop]:               http://www.mineshop.fr/acheter#acheter                         "1,040k"
 [Funville]:               https://www.funville.eu/pages/team                             "1,102k"
