@@ -45,7 +45,7 @@ Please do NOT list websites:
 | [Minehut Network][]         | [mcmonkey Skin Search][]     | [YouCanCraft][]             |
 | [GuildMaster][]             | [CraftFriends][]             | [Kratous / MinigameMC][]    |
 | [MCUsername][]              | [Xinscraft.nl][]             | [Becto.net][]               |
-| [Snapcraft.net][]           |                              |                             |
+| [Snapcraft.net][]           | [Flanderscraft.be][]         |                             |
 
 # Other Services using Crafatar
 
