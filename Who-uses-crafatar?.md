@@ -173,7 +173,7 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [NameMC]:                 https://namemc.com                                             "98k"
 [Shotbow]:                http://shotbow.net                                             "130k"
 [Epicube]:                http://epicube.fr                                              "149k"
-[WesterosCraft]:          https://westeroscraft.com/
+[WesterosCraft]:          https://westeroscraft.com/                                     "193k"
 [Apex Minecraft Hosting]: https://apexminecrafthosting.com                               "196k"
 [WynnCraft]:              https://wynncraft.com/                                         "213k"
 [Cosmic PVP]:             http://buy.cosmicpvp.me/                                       "216k"
