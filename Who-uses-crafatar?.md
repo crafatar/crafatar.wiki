@@ -32,20 +32,20 @@ Please do NOT list websites:
 | :---                        | :---                         | :---                        |
 | **[Technic Platform][]**    | **[Hypixel][]**              | **[Minecraft-Server.eu][]** |
 | **[Pixelmon Servers][]**    | **[MC Index][]**             | **[NameMC][]**              |
-| [Shotbow][]                 | [Epicube][]                  | [Apex Minecraft Hosting][]  |
-| [WynnCraft][] (Staff panel) | [Cosmic PVP][]               | [Plancke][]                 |
-| [Arkham Network][]          | [Alt Dispenser][]            | [SkinMe][]                  |
-| [MCUUID][]                  | [MineHQ][]                   | [GGServers][]               |
-| [World Of Minecraft][]      | [BeanBlockz][]               | [Terraconia][]              |
-| [Скины для Minecraft][]     | [Replay Mod][]               | [Saico PVP][]               |
-| [MyFTB.de][]                | [MCSkinHistory][]            | [HelloMiners][]             |
-| [MineShop][]                | [Funville][]                 | [Timolia][] (Staff tool)    |
-| [Frostcast][]               | [MC-Servers.org][]           | [FusionCraft][] (Staff tool)|
-| [Play Mindcrack][]          | [MCPE Stuffs][]              | [Avicus Network][]          |
-| [Minehut Network][]         | [mcmonkey Skin Search][]     | [YouCanCraft][]             |
-| [GuildMaster][]             | [CraftFriends][]             | [Kratous / MinigameMC][]    |
-| [MCUsername][]              | [Xinscraft.nl][]             | [Becto.net][]               |
-| [Snapcraft.net][]           | [Flanderscraft.be][]         |                             |
+| [Shotbow][]                 | [Epicube][]                  | [WesterosCraft]             |
+| [Apex Minecraft Hosting][]  | [WynnCraft][] (Staff panel)  | [Cosmic PVP][]              |
+| [Plancke][]                 | [Arkham Network][]           | [Alt Dispenser][]           |
+| [SkinMe][]                  | [MCUUID][]                   | [MineHQ][]                  |
+| [GGServers][]               | [World Of Minecraft][]       | [BeanBlockz][]              |
+| [Terraconia][]              | [Скины для Minecraft][]      | [Replay Mod][]              |
+| [Saico PVP][]               | [MyFTB.de][]                 | [MCSkinHistory][]           |
+| [HelloMiners][]             | [MineShop][]                 | [Funville][]                |
+| [Timolia][] (Staff tool)    | [Frostcast][]                | [MC-Servers.org][]          |
+| [FusionCraft][] (Staff tool)| [Play Mindcrack][]           | [MCPE Stuffs][]             |
+| [Avicus Network][]          | [Minehut Network][]          | [mcmonkey Skin Search][]    |
+| [YouCanCraft][]             | [GuildMaster][]              | [CraftFriends][]            |
+| [Kratous / MinigameMC][]    | [MCUsername][]               | [Xinscraft.nl][]            |
+| [Becto.net][]               | [Snapcraft.net][]            | [Flanderscraft.be][]        |
 
 # Other Services using Crafatar
 
@@ -53,6 +53,9 @@ Please do NOT list websites:
 
 ### [Technic Launcher](http://technicpack.net/download)
 > Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
+
+### [WesterosCraft Launcher](http://www.westeroscraft.com/wiki/custom-launcher/)
+> A modern, elegant launcher written in Node.js & Electron. Join the network seamlessly with the click of a button. *[source code](https://github.com/WesterosCraftCode/ElectronLauncher)*
 
 ### [MultiMC](https://multimc.org)
 > Allows you to manage **multiple instances** of Minecraft with mods, texture packs, etc. *[source code](https://github.com/MultiMC/MultiMC5)*
@@ -170,6 +173,7 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [NameMC]:                 https://namemc.com                                             "98k"
 [Shotbow]:                http://shotbow.net                                             "130k"
 [Epicube]:                http://epicube.fr                                              "149k"
+[WesterosCraft]:          https://westeroscraft.com/
 [Apex Minecraft Hosting]: https://apexminecrafthosting.com                               "196k"
 [WynnCraft]:              https://wynncraft.com/                                         "213k"
 [Cosmic PVP]:             http://buy.cosmicpvp.me/                                       "216k"
