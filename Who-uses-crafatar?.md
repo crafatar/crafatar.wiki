@@ -54,7 +54,7 @@ Please do NOT list websites:
 ### [Technic Launcher](http://technicpack.net/download)
 > Install thousands of **modpacks** with one simple click. *[source code](https://github.com/technicpack?utf8=%E2%9C%93&query=launcher)*
 
-### [WesterosCraft Launcher](http://www.westeroscraft.com/wiki/custom-launcher/)
+### [WesterosCraft Launcher](http://www.westeroscraft.com/threads/new-launcher-alpha-tests.1113/)
 > A modern, elegant launcher written in Node.js & Electron. Join the network seamlessly with the click of a button. *[source code](https://github.com/WesterosCraftCode/ElectronLauncher)*
 
 ### [MultiMC](https://multimc.org)
