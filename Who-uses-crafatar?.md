@@ -30,22 +30,22 @@ Please do NOT list websites:
 
 | Websites                    | using                        | Crafatar                    |
 | :---                        | :---                         | :---                        |
-| **[Technic Platform][]**    | **[Hypixel][]**              | **[Minecraft-Server.eu][]** |
-| **[Pixelmon Servers][]**    | **[MC Index][]**             | **[NameMC][]**              |
-| [Shotbow][]                 | [Epicube][]                  | [WesterosCraft]             |
-| [Apex Minecraft Hosting][]  | [WynnCraft][] (Staff panel)  | [Cosmic PVP][]              |
-| [Plancke][]                 | [Arkham Network][]           | [Alt Dispenser][]           |
-| [SkinMe][]                  | [MCUUID][]                   | [MineHQ][]                  |
-| [GGServers][]               | [World Of Minecraft][]       | [BeanBlockz][]              |
-| [Terraconia][]              | [Скины для Minecraft][]      | [Replay Mod][]              |
-| [Saico PVP][]               | [MyFTB.de][]                 | [MCSkinHistory][]           |
-| [HelloMiners][]             | [MineShop][]                 | [Funville][]                |
-| [Timolia][] (Staff tool)    | [Frostcast][]                | [MC-Servers.org][]          |
-| [FusionCraft][] (Staff tool)| [Play Mindcrack][]           | [MCPE Stuffs][]             |
-| [Avicus Network][]          | [Minehut Network][]          | [mcmonkey Skin Search][]    |
-| [YouCanCraft][]             | [GuildMaster][]              | [CraftFriends][]            |
-| [Kratous / MinigameMC][]    | [MCUsername][]               | [Xinscraft.nl][]            |
-| [Becto.net][]               | [Snapcraft.net][]            | [Flanderscraft.be][]        |
+| **[NameMC][]**              | **[Hypixel][]**              | **[Technic Platform][]**    |
+| **[Minecraft-Server.eu][]** | **[Pixelmon Servers][]**     | **[Mineplex][]**            |
+| [Shotbow][]                 | [MC Index][]                 | [Epicube][]                 |
+| [WesterosCraft]             | [Apex Minecraft Hosting][]   | [WynnCraft][] (Staff panel) |
+| [Cosmic PVP][]              | [Plancke][]                  | [Arkham Network][]          |
+| [Alt Dispenser][]           | [SkinMe][]                   | [MCUUID][]                  |
+| [MineHQ][]                  | [GGServers][]                | [World Of Minecraft][]      |
+| [BeanBlockz][]              | [Terraconia][]               | [Скины для Minecraft][]     |
+| [Replay Mod][]              | [Saico PVP][]                | [MyFTB.de][]                |
+| [MCSkinHistory][]           | [HelloMiners][]              | [MineShop][]                |
+| [Funville][]                | [Timolia][] (Staff tool)     | [Frostcast][]               |
+| [MC-Servers.org][]          | [FusionCraft][] (Staff tool) | [Play Mindcrack][]          |
+| [MCPE Stuffs][]             | [Avicus Network][]           | [Minehut Network][]         |
+| [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
+| [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
+| [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
 
 # Other Services using Crafatar
 
@@ -165,13 +165,14 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 
 <!-- Website links used in table above -->
 
-[Technic Platform]:       http://technicpack.net                                         "10k"
-[Hypixel]:                https://hypixel.net                                            "12k"
-[Minecraft-Server.eu]:    https://minecraft-server.eu/tools/skins                        "33k"
-[Pixelmon Servers]:       http://pixelmonservers.com                                     "71k"
-[MC Index]:               https://minecraft-index.com                                    "93k"
-[NameMC]:                 https://namemc.com                                             "98k"
-[Shotbow]:                http://shotbow.net                                             "130k"
+[NameMC]:                 https://namemc.com                                             "5k"
+[Hypixel]:                https://hypixel.net                                            "9k"
+[Technic Platform]:       https://technicpack.net                                        "15k"
+[Minecraft-Server.eu]:    https://minecraft-server.eu/tools/skins                        "42k"
+[Pixelmon Servers]:       http://pixelmonservers.com                                     "85k"
+[Mineplex]:               https://mineplex.com                                           "104k"
+[Shotbow]:                http://shotbow.net                                             "128k"
+[MC Index]:               https://minecraft-index.com                                    "129k"
 [Epicube]:                http://epicube.fr                                              "149k"
 [WesterosCraft]:          https://westeroscraft.com/                                     "193k"
 [Apex Minecraft Hosting]: https://apexminecrafthosting.com                               "196k"
