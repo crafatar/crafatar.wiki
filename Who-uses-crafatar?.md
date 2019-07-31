@@ -158,6 +158,9 @@ Please do NOT list websites:
 ### [Skin Fixer](https://www.curseforge.com/minecraft/mc-mods/skin-fixer)
 > Fixes the no skin issue that Minecraft 1.6.4 clients face. *[source code](https://github.com/Sm0keySa1m0n/skin-fixer)*
 
+### [SwSkin SnowDev](https://www.curseforge.com/minecraft/mc-mods/swskin)
+> Fixes skins on Minecraft 1.5.x - 1.7.x.
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
