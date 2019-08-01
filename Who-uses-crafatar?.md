@@ -120,9 +120,6 @@ Please do NOT list websites:
 
 ## Mobile Apps
 
-### [Skins for Minecraft](https://play.google.com/store/apps/details?id=com.mega_mc.mcpeskinstudio) for Android
-> Discover, search, and download MCPE skins. *[source code](https://github.com/h10998/mcpeskinstudio)*
-
 ### [Skinseed](https://itunes.apple.com/us/developer/jason-taylor/id578030813) for iOS
 > Discover, search, and edit MC + MCPE skins.
 
