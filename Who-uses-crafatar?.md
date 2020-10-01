@@ -158,6 +158,9 @@ Please do NOT list websites:
 ### [SwSkin SnowDev](https://www.curseforge.com/minecraft/mc-mods/swskin)
 > Fixes skins on Minecraft 1.5.x - 1.7.x.
 
+### [Minecraft UUID](https://minecraftuuid.com)
+> Look up Minecraft usernames and UUIDs - find player information such as join date, previous names and their skin.
+
 -----
 
 Is something missing on this list? Please [add it](https://github.com/crafatar/crafatar/wiki/Who-uses-crafatar%3F/_edit)!
