@@ -46,7 +46,7 @@ Please do NOT list websites:
 | [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
 | [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
 | [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
-| [BattleCrate.io][]            |
+| [BattleCrate.io][]          | [FantasticCraft][]
 
 # Other Services using Crafatar
 
@@ -219,3 +219,4 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [MCUsername]:             http://mcusername.net/                                         "7,967k"
 [Flanderscraft.be]:       https://punishments.flanderscraft.be/                          "250"
 [BattleCrate.io]:         http://battlecrate.io                                          ""
+[FantasticCraft]:         https://fantasticcraft.ru/                                     ""
