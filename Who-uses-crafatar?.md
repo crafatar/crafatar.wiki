@@ -46,7 +46,6 @@ Please do NOT list websites:
 | [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
 | [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
 | [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
-| [ServerFlex.io][]           | [FantasticCraft][]           | [CLWO.eu][]                 |
 
 # Other Services using Crafatar
 
@@ -217,7 +216,3 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [CraftFriends]:           http://www.craftfriends.fr/?post_type=forum                    "4,679k"
 [Kratous / MinigameMC]:   https://kratous.net/                                           "6,251k"
 [MCUsername]:             http://mcusername.net/                                         "7,967k"
-[Flanderscraft.be]:       https://punishments.flanderscraft.be/                          "250"
-[BattleCrate.io]:         http://battlecrate.io                                          ""
-[FantasticCraft]:         https://fantasticcraft.ru/                                     ""
-[CLWO.eu]:                https://clwo.eu/                                               ""
