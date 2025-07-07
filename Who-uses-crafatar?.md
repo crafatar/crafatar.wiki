@@ -46,6 +46,7 @@ Please do NOT list websites:
 | [mcmonkey Skin Search][]    | [YouCanCraft][]              | [GuildMaster][]             |
 | [CraftFriends][]            | [Kratous / MinigameMC][]     | [MCUsername][]              |
 | [Xinscraft.nl][]            | [Becto.net][]                | [Snapcraft.net][]           |
+| [skyblock.finance][]        |                              |                             |
 
 # Other Services using Crafatar
 
@@ -216,3 +217,4 @@ Is something missing on this list? Please [add it](https://github.com/crafatar/c
 [CraftFriends]:           http://www.craftfriends.fr/?post_type=forum                    "4,679k"
 [Kratous / MinigameMC]:   https://kratous.net/                                           "6,251k"
 [MCUsername]:             http://mcusername.net/                                         "7,967k"
+[skyblock.finance]:       https://skyblock.finance                                       "?,???k"
